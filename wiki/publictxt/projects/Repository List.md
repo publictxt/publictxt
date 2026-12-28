@@ -1,7 +1,7 @@
 #project #list 
 
 ## Linked Repositories
-
+- [PublicTxt](https://github.com/publictxt/publictxt) **Core concept, spec and documentation**
 - [PublicTxt-Pages](https://jaysen.co.za/wiki/projects/publictxt/projects/publictxt-pages/publictxt-pages/) **Static-site generator with dynamic client-side layer**
     - Uses Hugo for static site generation
 	- Pagefind search & JS faceted browse for PublicTxt/Obsidian repos.

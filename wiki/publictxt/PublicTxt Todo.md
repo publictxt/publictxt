@@ -11,6 +11,9 @@ tags:
 
 #task-publictxt
 
+- [x] Rename main repo to PublicTxt
+- [x] Use Custom domain publictxt.net for project home / main repo
+
 ## [PublicTxt Pages](projects/publictxt-pages/PublicTxt%20Pages.md)
 
 ### Features
