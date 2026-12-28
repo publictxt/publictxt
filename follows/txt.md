@@ -57,6 +57,7 @@ Jaysen Naidoo's PublicTxt instance
 - [20261003](../community/txt/blog/2026/20261003.md)
 - [How wiki trails came together](../community/txt/community/obsidian-wikitrails/wikitrails-test-vault/trails/How%20wiki%20trails%20came%20together.md)
 - [Hugo](../community/txt/wiki/Projects/PublicTxt/Tools/Hugo.md)
+- [Obsidian Plugins for PublicTxt](../community/txt/wiki/Projects/PublicTxt/projects/obsidian-plugins/Obsidian%20Plugins%20for%20PublicTxt.md)
 - [Obsidian Search Facets Plugin](../community/txt/wiki/Projects/Obsidian%20Plugins/Obsidian%20Search%20Facets%20Plugin.md)
 - [Pagefind](../community/txt/wiki/Projects/PublicTxt/Tools/Pagefind.md)
 - [README](../community/txt/community/obsidian-wikitrails/docs/features/README.md)

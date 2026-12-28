@@ -53,6 +53,7 @@ tags:
 - [x] Upstream font size doesn't match - so harder to compare than required
 
 ### Features
+- [ ] Exclude community folder for current repo in remotes - should not be able to copy a page that has been forked or mirrored into a remote repo from this repo
 - [x] Check View Update UI/UX
 - [x] Filter by filename . behind a button, with filter by Tag behind a button too
 - [ ] [Custom schema](docs/schemas/Repo%20Layout%20Schema.md)
