@@ -9,7 +9,7 @@ tags: [publictxt, docs, roadmap]
 |---|---|
 | [Obsidian PublicTxt Facets](projects/obsidian-plugins/publictxt-facets/Obsidian%20PublicTxt%20Facets%20Plugin.md) | v1.0 released |
 | [Obsidian Markdown Remotes](projects/obsidian-plugins/markdown-remotes/Obsidian%20Markdown%20Remotes%20Plugin.md) | In progress — follow repos, mirror and fork pages (desktop) |
-| [PublicTxt Pages](projects/publictxt-pages/PublicTxt%20Pages.md) | Working — this site, [publictxt.github.io/publictext](https://publictxt.github.io/publictext/) |
+| [PublicTxt Pages](projects/publictxt-pages/PublicTxt%20Pages.md) | Working — this site, [publictxt.net](https://publictxt.net/) |
 | Format specification | Draft; the [working layout](Repository-Structure.md) follows PublicTxt-Pages |
 | [WikiTool](projects/WikiTool.md) | In progress |
 | [PublicTxt.net](projects/PublicTxt.net.md) | In progress |

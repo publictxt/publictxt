@@ -50,4 +50,4 @@ Upstream list: [docs/wiki/issues.md](https://github.com/publictxt/publictxt-page
 ## Links
 
 - [Repository](https://github.com/publictxt/publictxt-pages)
-- Live: this site, [publictxt.github.io/publictext](https://publictxt.github.io/publictext/)
+- Live: this site, [publictxt.net](https://publictxt.net/)

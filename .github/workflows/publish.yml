@@ -1,6 +1,6 @@
 # Publish a PublicTxt content repo with publictxt-pages via GitHub Pages.
 #
-# Copy this file into the CONTENT repo (e.g. publictxt/publictext) as
+# Copy this file into the CONTENT repo (e.g. publictxt/publictxt) as
 #   .github/workflows/publish.yml
 # and in that repo's Settings -> Pages set "Source" to "GitHub Actions"
 # (the custom domain stays configured there; the CNAME file is no longer needed).
@@ -65,7 +65,7 @@ jobs:
         env:
           # Switch to https://publictxt.net/ once the custom domain is set up
           # (wiki/publictxt/Publishing.md#custom-domain).
-          HUGO_BASEURL: https://publictxt.github.io/publictext/
+          HUGO_BASEURL: https://publictxt.net
           # "Edit this page" links: this repo's edit URL on the branch being built.
           HUGO_PARAMS_EDITURL: ${{ github.server_url }}/${{ github.repository }}/edit/${{ github.ref_name }}/
         # The runner's python3 (3.11+; tomllib) is enough; build.py needs no packages.

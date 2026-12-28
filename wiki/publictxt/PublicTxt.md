@@ -1,5 +1,5 @@
 ---
-bookmark: https://github.com/publictxt/publictext
+bookmark: https://github.com/publictxt/publictxt
 tags: [publictxt, project, docs]
 ---
 # Overview

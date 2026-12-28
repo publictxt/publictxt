@@ -42,7 +42,7 @@ The [Roadmap](wiki/publictxt/Roadmap.md) has the detail.
 | -------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
 | [Format specification](wiki/publictxt/docs/spec/publictxt-spec.md) v0.1 and [conformance fixtures](wiki/publictxt/docs/spec/fixtures/) | Draft                                                                                      |
 | [Architecture decisions](wiki/publictxt/docs/adr/)                                                                                     | Recorded; several still proposed                                                           |
-| [PublicTxt-Pages](#publictxt-pages): static site                                                                                       | Working: live at [publictxt.github.io/publictext](https://publictxt.github.io/publictext/) |
+| [PublicTxt-Pages](#publictxt-pages): static site                                                                                       | Working: live at [publictxt.net](https://publictxt.net/) |
 | [Obsidian-PublicTxt-Facets](#Obsidian-PublicTxt-Facets): browse a vault by facets                                                      | v1.0 released                                                                              |
 | [Obsidian Markdown Remotes](#obsidian-markdown-remotes): follow repos, fork pages                                                    | v0.5 released                                                                              |
 | [WikiTool](#wikitool)                                                                                                                  | In progress                                                                                |
@@ -168,7 +168,7 @@ Deferred until the v1 aggregation-and-publish story works and is used. Each has 
 
 ## This repository
 
-A working PublicTxt repository, published as [publictxt.github.io/publictext/](https://publictxt.github.io/publictext/) (see [Publishing](wiki/publictxt/projects/publictxt-pages/Publishing.md)). It also holds the project's own docs:
+A working PublicTxt repository, published as [publictxt.net/](https://publictxt.net/) (see [Publishing](wiki/publictxt/projects/publictxt-pages/Publishing.md)). It also holds the project's own docs:
 
 - `wiki/publictxt/`: project documentation
 - `wiki/publictxt/docs/spec/`: format specification and conformance fixtures

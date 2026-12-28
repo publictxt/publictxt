@@ -31,12 +31,12 @@ Every push to the publishing branch republishes. **Actions → Publish site → 
 
 ## This repository
 
-- Workflow: [`.github/workflows/publish.yml`](https://github.com/publictxt/publictext/blob/main/.github/workflows/publish.yml), publishing from `main`
-- Settings: [`settings/site.toml`](https://github.com/publictxt/publictext/blob/main/settings/site.toml)
+- Workflow: [`.github/workflows/publish.yml`](https://github.com/publictxt/publictxt/blob/main/.github/workflows/publish.yml), publishing from `main`
+- Settings: [`settings/site.toml`](https://github.com/publictxt/publictxt/blob/main/settings/site.toml)
 
 ## Custom domain
 
-This site is served at `https://publictxt.github.io/publictext/` for now. To move it to `https://publictxt.net/`:
+This site is served at `https://publictxt.net/` for now. To move it to `https://publictxt.net/`:
 
 1. At the DNS provider, point the domain at GitHub Pages ([GitHub's guide](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site)).
 2. Repo → **Settings → Pages → Custom domain**: `publictxt.net`; tick *Enforce HTTPS* once offered.
