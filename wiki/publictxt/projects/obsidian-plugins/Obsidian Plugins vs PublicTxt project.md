@@ -16,7 +16,7 @@ A: It's a genuinely interesting alternative. Here's how it weighs up:
 - **Plugin API is limited by design.** Obsidian deliberately restricts what plugins can do — especially around networking, file system access outside the vault, and anything that looks like a "second app." Selective aggregation from external repos (your killer feature) is exactly the kind of thing that bumps against those limits.
 - **No web client.** Obsidian is desktop-only (the Publish product is separate and paid). A Blazor web client for collaboration has no Obsidian equivalent.
 - **Link format lock-in.** Obsidian defaults to `[[wikilinks]]`. You'd be fighting to keep md-wiki syntax as the default, or accepting that the format spec bends to Obsidian's preferences.
-- **Two codebases, not one.** If you want PublicTxt to work without Obsidian too (CLI, web, non-Obsidian users), you still need PublicTxt.net. The plugin becomes a third client alongside Blazor and Avalonia, not a replacement.
+- **Two codebases, not one.** If you want PublicTxt to work without Obsidian too (CLI, web, non-Obsidian users), you still need publictxt-dotnet. The plugin becomes a third client alongside Blazor and Avalonia, not a replacement.
 
 ## The Real Question
 

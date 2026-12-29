@@ -12,7 +12,7 @@ tags: [publictxt, docs, roadmap]
 | [PublicTxt Pages](projects/publictxt-pages/PublicTxt%20Pages.md) | Working — this site, [publictxt.net](https://publictxt.net/) |
 | Format specification | Draft; the [working layout](Repository-Structure.md) follows PublicTxt-Pages |
 | [WikiTool](projects/WikiTool.md) | In progress |
-| [PublicTxt.net](projects/PublicTxt.net.md) | In progress |
+| [publictxt-dotnet](projects/publictxt-dotnet.md) | In progress |
 | [CuratedCommons](projects/CuratedCommons.md) | Specification stage |
 
 ## v1

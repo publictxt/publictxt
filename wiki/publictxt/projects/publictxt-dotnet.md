@@ -1,10 +1,10 @@
 ---
-bookmark: https://github.com/publictxt/publictxt.net
+bookmark: https://github.com/publictxt/publictxt-dotnet
 tags:
   - publictxt
   - docs
 ---
-# PublicTxt.net
+# publictxt-dotnet
 
 In progress. A .NET implementation of [PublicTxt](../PublicTxt.md): a library that reads, writes and syncs PublicTxt repositories with Git, and the services and clients built on it.
 

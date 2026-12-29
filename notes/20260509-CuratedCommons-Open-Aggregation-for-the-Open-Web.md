@@ -27,11 +27,11 @@ This means:
 - **Curation itself becomes a publishable, citable artifact** - not a byproduct locked inside someone else's database.
 - **Communities can fork curated collections**, building alternative interpretations on top of the same content, just as Creative Commons allows remixing of the work itself.
 
-The standard for storing this curation is the W3C Web Annotation standard, extended with PublicTxt syntax. It's plaintext, Git-backed, and compatible with existing tools like Obsidian - meaning your curated commons is as portable and durable as the content it references.
+The standard for storing this curation is the W3C Web Annotation standard, extended with PublicTxt syntax. It's plaintext, [Git-backed](../wiki/Computer-Science/Software%20Development/Git.md), and compatible with existing tools like Obsidian - meaning your curated commons is as portable and durable as the content it references.
 
 ## Zero-Cost, Open Infrastructure
 
-One of the core commitments of PublicTxt is that infrastructure should be free. Curated Commons inherits this fully. Curation repositories live on free Git hosting - GitHub, GitLab, or anywhere that speaks Git. There's no subscription, no API key, no platform dependency. Any community can spin up a Curated Commons repository at zero cost and publish their collective interpretation of the web.
+One of the core commitments of PublicTxt is that infrastructure should be free. Curated Commons inherits this fully. Curation repositories live on free [Git](../wiki/Computer-Science/Software%20Development/Git.md) hosting - GitHub, GitLab, or anywhere that speaks Git. There's no subscription, no API key, no platform dependency. Any community can spin up a Curated Commons repository at zero cost and publish their collective interpretation of the web.
 
 This isn't incidental. It's the whole point. When infrastructure is free and open, curation becomes a community act rather than a commercial one.
 
@@ -39,7 +39,7 @@ This isn't incidental. It's the whole point. When infrastructure is free and ope
 
 Decentralized curation raises a real question: how do you know whose curation to trust?
 
-[PublicTxt](../wiki/publictxt/PublicTxt.md)'s community features build reputation from transparent contribution history stored in Git. Every annotation, every edit, every curated collection is versioned and attributable. Reputation emerges from the record of what someone has contributed, not from a score assigned by an algorithm. Communities can weight voices according to their own standards - peer review for research communities, editorial judgment for journalism, consensus mechanisms for open collectives.
+[PublicTxt](../wiki/publictxt/PublicTxt.md)'s community features build reputation from transparent contribution history stored in [Git](../wiki/Computer-Science/Software%20Development/Git.md). Every annotation, every edit, every curated collection is versioned and attributable. Reputation emerges from the record of what someone has contributed, not from a score assigned by an algorithm. Communities can weight voices according to their own standards - peer review for research communities, editorial judgment for journalism, consensus mechanisms for open collectives.
 
 No central authority decides whose voice matters. The community does.
 

@@ -6,6 +6,7 @@ tags:
   - design
   - dev
   - ai
+  - git
 created: 2026-12-04
 updated: 2026-12-04
 ---
@@ -15,7 +16,7 @@ The [Obsidian PublicTxt Remotes Plugin](../../wiki/publictxt/projects/obsidian-p
 
 Then you have to decide what to do: **Overwrite** your copy with the new version, **Write alongside** it, or **Keep mine**. Until now, the [compare](../../community/publictxt-remotes/docs/features/compare.md) view gave you a line count ("12 lines added, 3 removed since you forked") and upstream's page, rendered. That was enough to know something had changed, but not *what* had changed. You had to read both versions side by side and spot the differences yourself.
 
-So compare now has a diff, the kind you'd expect from a git client.
+So compare now has a diff, the kind you'd expect from a [Git](../../wiki/Computer-Science/Software%20Development/Git.md) client.
 
 ## What it looks like
 ![git-diff-side-by-side](git-diff-side-by-side.png)

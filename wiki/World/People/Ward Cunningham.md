@@ -4,6 +4,7 @@ tags:
   - compsci
   - wiki
   - rated
+  - person
 category:
   - CompSci
   - Tech

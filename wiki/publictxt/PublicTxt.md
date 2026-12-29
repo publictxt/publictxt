@@ -4,7 +4,7 @@ tags: [publictxt, project, docs]
 ---
 # Overview
 
-is an experiment in using Git repositories as an interoperability layer and online storage for public and community knowledge. By using free Git hosting and plain-text Markdown, individuals and communities can share, curate and collaborate on content without a centralised platform or paid infrastructure.
+is an experiment in using [Git](../Computer-Science/Software%20Development/Git.md) repositories as an interoperability layer and online storage for public and community knowledge. By using free Git hosting and plain-text Markdown, individuals and communities can share, curate and collaborate on content without a centralised platform or paid infrastructure.
 
 Desktop and web tools sync between local working copies and one or more Git repositories, **selectively aggregate content from other people's repositories**, and publish to the web with static site generation - all on plain Markdown that outlives the tooling.
 

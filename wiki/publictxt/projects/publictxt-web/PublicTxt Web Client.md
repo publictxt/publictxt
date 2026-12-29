@@ -28,7 +28,7 @@ Output must be identical to Obsidian output under the [spec](../../docs/spec/pub
 
 Both consume the same format-neutral Aggregator API (JSON + feeds). The client choice must not shape the node.
 
-**A. Blazor WebAssembly** ([PublicTxt.net](../PublicTxt.net.md)): local-first.
+**A. Blazor WebAssembly** ([publictxt-dotnet](../publictxt-dotnet.md)): local-first.
 - Client-side SQLite cache of opened repos for fast search and facets.
 - Server side only where the browser can't do the work (Git auth, CORS, large fetches). Prefer the Aggregator over a separate backend.
 

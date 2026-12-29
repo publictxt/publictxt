@@ -49,7 +49,7 @@ Kept as the rest of the filter is ([check.md](check.md#filter)).
 
 ## Tag index
 
-Tags are in file contents, and clones don't hold contents up front ([git.md](git.md)). They are
+Tags are in file contents, and clones don't hold contents up front ([git.md](../../../../wiki/Computer-Science/Software%20Development/Git.md)). They are
 fetched at the first tag use for a source, never by a check alone, unless it has followed tags. What was read is kept:
 
 ```

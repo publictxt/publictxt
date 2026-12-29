@@ -46,7 +46,7 @@ The [Roadmap](wiki/publictxt/Roadmap.md) has the detail.
 | [Obsidian-PublicTxt-Facets](#Obsidian-PublicTxt-Facets): browse a vault by facets                                                      | v1.0 released                                                                              |
 | [Obsidian Markdown Remotes](#obsidian-markdown-remotes): follow repos, fork pages                                                    | v0.5 released                                                                              |
 | [WikiTool](#wikitool)                                                                                                                  | In progress                                                                                |
-| [PublicTxt.net](#publictxtnet): .NET implementation                                                                                    | In progress                                                                                |
+| [publictxt-dotnet](#publictxt-dotnet): .NET implementation                                                                             | In progress                                                                                |
 | [CuratedCommons](#curatedcommons)                                                                                                      | Specification stage                                                                        |
 | `ptx` CLI: validate, publish, follow, aggregate                                                                                        | Planned                                                                                    |
 | [PublicTxt Web](wiki/publictxt/projects/publictxt-web/PublicTxt%20Web.md), including desktop apps                                      | Deferred ([ADR-0008](wiki/publictxt/docs/adr/0008-obsidian-is-the-editor.md))              |
@@ -89,11 +89,11 @@ see [publictxt/obsidian-publictxt-facets GitHub repo](https://github.com/publict
 see [publictxt/obsidian-markdown-remotes GitHub repo](https://github.com/publictxt/obsidian-markdown-remotes)
 
 
-### PublicTxt.net
+### publictxt-dotnet
 
-[PublicTxt.net](wiki/publictxt/projects/PublicTxt.net.md): .NET implementation. Core libraries, feature services, Git and database infrastructure.
+[publictxt-dotnet](wiki/publictxt/projects/publictxt-dotnet.md): .NET implementation. Core libraries, feature services, Git and database infrastructure.
 
-see [publictxt/publictxt.net GitHub repo](https://github.com/publictxt/publictxt.net)
+see [publictxt/publictxt-dotnet GitHub repo](https://github.com/publictxt/publictxt-dotnet)
 
 ### CuratedCommons
 

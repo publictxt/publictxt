@@ -64,7 +64,7 @@ Nor in the plugin's own folders (`placeProblem()`, `src/core/copy/place.ts`; `ne
 source's mirror folder (`mirrorFolderOf()`), where it would pass for upstream's. The community
 folder around them takes forks. The fork modal checks the plan first (`VaultLook.refused`), so it
 says why before writing. Upstream's paths are made safe before this
-([git.md](git.md)), so this catches a folder from settings or a follow note, and a repo's own
+([git.md](../../../../wiki/Computer-Science/Software%20Development/Git.md)), so this catches a folder from settings or a follow note, and a repo's own
 hidden folders (`.github/`).
 
 ## When
