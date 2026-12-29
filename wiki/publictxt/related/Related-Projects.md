@@ -1,5 +1,5 @@
 ---
-tags: [publictxt, docs]
+tags: [docs]
 ---
 # Related projects and tools
 

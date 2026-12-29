@@ -7,7 +7,7 @@ category:
 
 # PublicTxt Static Site Generation using Hugo
 
-#dev #publictxt #project
+#dev #project
 
 Static site generation for [Project PublicTxt](../../wiki/publictxt/PublicTxt.md) using [Hugo](https://gohugo.io/)
 

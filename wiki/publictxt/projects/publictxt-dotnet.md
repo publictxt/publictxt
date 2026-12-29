@@ -1,7 +1,6 @@
 ---
 bookmark: https://github.com/publictxt/publictxt-dotnet
 tags:
-  - publictxt
   - docs
 ---
 # publictxt-dotnet

@@ -2,7 +2,6 @@
 web:
 tags:
   - dev
-  - publictxt
   - obsidian
   - plugin
 aliases:

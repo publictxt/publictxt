@@ -11,7 +11,7 @@ mirror_commit: 9f48d9e6910e980b52ea90167cea50c5fdc78ef0
 mirror_blob: 7d75e3e409d512517f7dcc87676a38c3ee192184
 mirror_date: 2026-12-22T16:53:44+02:00
 ---
-#pkm #knowledge-management #dev #project #compsci #publictxt 
+#pkm #knowledge-management #dev #project #compsci
 
 **Superceded by [Obsidian PublicTxt Facets Plugin](../../../../../wiki/publictxt/projects/obsidian-plugins/publictxt-facets/Obsidian%20PublicTxt%20Facets%20Plugin.md)**
 

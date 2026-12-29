@@ -6,7 +6,6 @@ tags:
   - obsidian
   - plugin
   - wiki
-  - publictxt
 rating: "4"
 bookmark: https://github.com/jaysen/obsidian-wikitrails
 fork_remote: txt

@@ -1,5 +1,5 @@
 # Fix to publictxt-pages: search on sites served from a subpath
-#publictxt #bugfix #search #publictxt-pages
+#bugfix #search #publictxt-pages
 
 The search page on the published site showed "The search index has not been built yet", even though the index had been built and deployed.
 

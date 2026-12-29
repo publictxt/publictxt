@@ -1,6 +1,6 @@
 ---
 description: Content licensing for a commons of forks and mirrors. Why share-alike, how attribution scales, and what is still open
-tags: [publictxt, docs, licensing]
+tags: [docs, licensing]
 ---
 # Licensing content in PublicTxt
 

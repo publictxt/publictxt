@@ -1,5 +1,5 @@
 ---
-tags: [publictxt, docs, spec]
+tags: [docs, spec]
 ---
 # Repository structure
 

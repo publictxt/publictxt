@@ -1,6 +1,5 @@
 ---
 tags:
-  - publictxt
   - wiki
   - wikis
   - zomes
@@ -15,7 +14,7 @@ mirror_blob: b1c2e9fd836b6ed466cb2f87fa93235c99cfdecc
 mirror_date: 2026-11-27T16:38:38+02:00
 ---
 ## Tags
-- as normal #publictxt 
+- as normal
 
 ## Links
 - as normal [PublicTxt](../../../../wiki/publictxt/PublicTxt.md)

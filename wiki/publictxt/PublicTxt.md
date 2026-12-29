@@ -1,6 +1,6 @@
 ---
 bookmark: https://github.com/publictxt/publictxt
-tags: [publictxt, project, docs]
+tags: [project, docs]
 ---
 # Overview
 

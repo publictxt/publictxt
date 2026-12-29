@@ -1,7 +1,7 @@
 ---
 title: Index Schema
 created: 2026-12-22
-tags: [publictxt, docs, schemas, index]
+tags: [docs, schemas, index]
 ---
 # Index Schema
 

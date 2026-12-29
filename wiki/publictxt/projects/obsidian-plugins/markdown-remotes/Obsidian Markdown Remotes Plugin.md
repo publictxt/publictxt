@@ -1,7 +1,6 @@
 ---
 bookmark: https://github.com/publictxt/obsidian-markdown-remotes
 tags:
-  - publictxt
   - obsidian
   - plugin
   - docs

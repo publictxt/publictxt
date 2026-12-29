@@ -1,4 +1,4 @@
-#publictxt #obsidian #plugin #dev/planned #idea 
+#obsidian #plugin #dev/planned #idea
 
 All [PublicTxt](../../PublicTxt.md) functionality in one
 - including Git for current wiki

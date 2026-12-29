@@ -2,7 +2,6 @@
 aliases:
   - Learning Erlang by building a Discovery Node for PublicTxt
 tags:
-  - publictxt
   - erlang
   - publictxt-web
   - design

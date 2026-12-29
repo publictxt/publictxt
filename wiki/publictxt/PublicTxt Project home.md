@@ -1,7 +1,6 @@
 ---
 description: Documentation for Project PublicTxt and its tools
 tags:
-  - publictxt
   - docs
 is-folder-index: true
 ---

@@ -1,7 +1,7 @@
 ---
 title: Follow Schema
 created: 2026-12-22
-tags: [publictxt, docs, schemas, follows]
+tags: [docs, schemas, follows]
 ---
 # Follow Schema
 

@@ -8,7 +8,7 @@ mirror_date: 2026-11-27T16:38:38+02:00
 ---
 [PublicTxt](../../../../wiki/publictxt/PublicTxt.md) [PublicTxt Projects](PublicTxt%20Projects.md) [CuratedCommons](../../../../wiki/publictxt/projects/CuratedCommons.md)
 
-#project #political #info-politics #public #publictxt
+#project #political #info-politics #public
 
 
 - Radical Sharing

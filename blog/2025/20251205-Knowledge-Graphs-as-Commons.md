@@ -15,7 +15,7 @@ fork_date: 2026-11-17T21:29:23+02:00
 ---
 # Knowledge Graphs as Commons
 
-#writing #publictxt #knowledge-graphs #social-software #commons #infopolitics  #knowledge-management 
+#writing #knowledge-graphs #social-software #commons #infopolitics  #knowledge-management
 
 
 ## We under-share

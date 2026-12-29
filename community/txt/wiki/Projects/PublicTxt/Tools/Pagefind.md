@@ -8,7 +8,7 @@ mirror_commit: fc15dd6a0c4d1d50d7ace8cfb9345792a49731b8
 mirror_blob: d3d74c7805f597e6b3b0a6e4e1f797b60f4ce0e8
 mirror_date: 2026-12-01T16:12:22+02:00
 ---
-#software #dev #compsci #publictxt 
+#software #dev #compsci
 
 Used by [PublicTxt Pages](../../../../../../wiki/publictxt/projects/publictxt-pages/PublicTxt%20Pages.md) 
 

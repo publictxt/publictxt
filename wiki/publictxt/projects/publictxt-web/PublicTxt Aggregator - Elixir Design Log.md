@@ -1,6 +1,5 @@
 ---
 tags:
-  - publictxt
   - publictxt-web
   - elixir
   - design

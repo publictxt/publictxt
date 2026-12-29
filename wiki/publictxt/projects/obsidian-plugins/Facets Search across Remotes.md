@@ -1,7 +1,6 @@
 ---
 created: 2026-12-23
 tags:
-  - publictxt
   - obsidian
   - plugin
   - dev/planned

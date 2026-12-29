@@ -5,7 +5,6 @@ tags:
   - wikis
   - wiki
   - git
-  - publictxt
   - newpublic
 mirror_remote: pwiki
 mirror_path: 01-projects/publictxt/Git Based Wikis.md

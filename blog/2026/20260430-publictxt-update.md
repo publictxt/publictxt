@@ -1,5 +1,5 @@
 # PublicTxt update: narrowing the focus
-#publictxt #project
+#project
 
 Updated the project README to reduce the focus to the core set of features: primarily **selective aggregation** using [Git](../../wiki/Computer-Science/Software%20Development/Git.md) repositories.
 

@@ -2,7 +2,6 @@
 project:
   - PublicText
 tags:
-  - publictxt
   - dotnet
   - dev
   - project

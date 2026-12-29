@@ -1,8 +1,6 @@
 ---
 project:
   - PublicText
-tags:
-  - publictxt
 mirror_remote: pwiki
 mirror_path: 01-projects/publictxt/PublicTxt Readme.md
 mirror_branch: master

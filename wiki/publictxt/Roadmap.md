@@ -1,5 +1,5 @@
 ---
-tags: [publictxt, docs, roadmap]
+tags: [docs, roadmap]
 ---
 # Roadmap
 

@@ -1,6 +1,5 @@
 ---
 tags:
-  - publictxt
   - dotnet
   - web
 category:

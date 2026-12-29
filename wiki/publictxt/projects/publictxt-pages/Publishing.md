@@ -1,5 +1,5 @@
 ---
-tags: [publictxt, docs, publictxt-pages]
+tags: [docs, publictxt-pages]
 ---
 # Publishing a PublicTxt site
 

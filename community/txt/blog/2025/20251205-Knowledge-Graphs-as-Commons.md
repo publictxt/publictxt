@@ -16,7 +16,7 @@ mirror_date: 2026-12-22T16:35:51+02:00
 ---
 # Knowledge Graphs as Commons
 
-#writing #publictxt #knowledge-graphs #social-software #commons #infopolitics  #knowledge-management 
+#writing #knowledge-graphs #social-software #commons #infopolitics  #knowledge-management
 
 
 ## We under-share

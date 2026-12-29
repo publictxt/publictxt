@@ -2,7 +2,6 @@
 tags:
   - dev
   - project
-  - publictxt
   - dev/web
   - dev/planned
   - publictxt-pages

@@ -6,7 +6,6 @@ collections:
   - notes
 tags:
   - project
-  - publictxt
   - social-software
   - social-bookmarking
   - infopolitics

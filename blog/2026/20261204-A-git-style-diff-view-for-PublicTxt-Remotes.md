@@ -1,6 +1,5 @@
 ---
 tags:
-  - publictxt
   - publictxt-remotes
   - obsidian
   - design

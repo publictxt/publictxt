@@ -1,7 +1,7 @@
 ---
 title: Repo Layout Schema
 created: 2026-12-22
-tags: [publictxt, docs, schemas, layout]
+tags: [docs, schemas, layout]
 aliases: [Custom schema]
 ---
 # Repo Layout Schema

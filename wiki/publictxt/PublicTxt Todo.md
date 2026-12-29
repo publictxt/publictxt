@@ -2,12 +2,11 @@
 aliases:
   - PublicText Todo
 tags:
-  - publictxt
   - sticky
   - tasks
   - "#project"
 ---
-[PublicTxt](PublicTxt.md) Tasks #publictxt #project 
+[PublicTxt](PublicTxt.md) Tasks #project
 
 #task-publictxt
 

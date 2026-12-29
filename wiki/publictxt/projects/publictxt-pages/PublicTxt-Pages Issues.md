@@ -1,4 +1,4 @@
-#project #dev #issues #publictxt 
+#project #dev #issues
 
 - [PublicTxt Pages](PublicTxt%20Pages.md)
 

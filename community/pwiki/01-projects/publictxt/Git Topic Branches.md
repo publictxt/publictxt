@@ -8,4 +8,4 @@ mirror_date: 2026-11-27T16:38:38+02:00
 ---
 [Git Namespaces](Git%20Namespaces.md) using branches 
 
-#publictxt [PublicTxt](../../../../wiki/publictxt/PublicTxt.md)
+[PublicTxt](../../../../wiki/publictxt/PublicTxt.md)

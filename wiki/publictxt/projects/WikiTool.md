@@ -1,6 +1,6 @@
 ---
 bookmark: https://github.com/jaysen/WikiTool
-tags: [publictxt, docs]
+tags: [docs]
 ---
 # WikiTool
 

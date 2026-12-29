@@ -5,7 +5,6 @@ aliases:
   - PublicTxt Instance - txt
 tags:
   - me
-  - publictxt
 web: https://jaysen.co.za
 bookmark: https://jaysen.co.za
 mirror_remote: pwiki

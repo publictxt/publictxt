@@ -1,7 +1,6 @@
 ---
 bookmark: https://github.com/publictxt/obsidian-publictxt-facets
 tags:
-  - publictxt
   - obsidian
   - plugin
   - docs

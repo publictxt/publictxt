@@ -2,7 +2,6 @@
 web: https://github.com/publictxt/obsidian-search-facets-archived
 tags:
   - dev
-  - publictxt
   - obsidian
   - plugin
 mirror_remote: pwiki
